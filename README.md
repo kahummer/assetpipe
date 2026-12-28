@@ -119,6 +119,14 @@ Read these as "the machinery works", not as expected accuracy:
 
 - [`docs/how-it-works.md`](docs/how-it-works.md): each step, what can go
   wrong, and which setting controls it
+- [`docs/tenets.md`](docs/tenets.md): proposed design tenets (draft for
+  discussion)
+- [`docs/roadmap.md`](docs/roadmap.md): draft proposal for SQL upgrades,
+  CSV/`dbt` alignment, and OS-Climate fit (for discussion)
+- [`docs/data-sources.md`](docs/data-sources.md): draft open data source
+  roadmap, starting with Oxford SFI / GeoAsset (for discussion)
+- [`docs/bibliography.md`](docs/bibliography.md): draft prioritised reading
+  list with practical summaries ([`references.bib`](docs/references.bib))
 - [`NOTICE-DATA.md`](NOTICE-DATA.md): where the data comes from and its terms
 - Tests: `uv run pytest`
 
